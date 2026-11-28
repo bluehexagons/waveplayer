@@ -34,4 +34,6 @@ The gateway keeps the development server bound to loopback. For a local producti
 
 ## Publish to GitHub Pages
 
-The [GitHub Actions workflow](../.github/workflows/deploy.yml) runs the checks and uploads the same build exercised by the browser suite. Pull requests run validation. Pushes to `main` and manual workflow runs targeting `main` publish the production artifact to [GitHub Pages](https://bluehexagons.github.io/waveplayer/).
+The [GitHub Actions workflow](../.github/workflows/deploy.yml) runs the checks on pushes to `main` and on manual runs initiated by maintainers. Runs targeting `main` publish the build exercised by the browser suite to [GitHub Pages](https://bluehexagons.github.io/waveplayer/).
+
+Run the checks locally before opening a pull request. Keep **Require approval for all external contributors** enabled in the repository's GitHub Actions settings so workflows proposed in forks require maintainer approval before they can run.
